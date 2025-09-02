@@ -1,10 +1,10 @@
 const express = require("express");
 const router = express.Router();
 
-//Insert Model
+//Insert Model - FIXED: Import correct model
 const Manager = require("../Model/ManagerModel");
 
-//Inser Manager Controller
+//Insert Manager Controller
 const ManagerController = require("../Controllers/ManagerControllers");
 
 router.get("/",ManagerController.getAllManagers); // All Data display
